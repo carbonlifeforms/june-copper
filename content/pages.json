@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "pages": [
+      {
+        "id": "shop",
+        "values": {
+          "title": "The shop",
+          "slug": "shop",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "The door is the green one. Three chairs, and a bench if you are waiting."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "We cut by appointment in the morning and take whoever is there in the afternoon."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

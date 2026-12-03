@@ -1,0 +1,15 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "June & Copper",
+        "line": "Three chairs.",
+        "hero": {
+          "path": "media/9f/9ffb82aa4d79f4bb7abb2fa457887ec92bc15d80b6cec105c3d82b672b61eaa0.jpg",
+          "alt": "Three chairs and their mirrors."
+        }
+      }
+    }
+  }
+}

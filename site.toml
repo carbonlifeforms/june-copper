@@ -1,0 +1,22 @@
+name = "June & Copper"
+theme = "custom"
+
+[[plugin]]
+id = "pages"
+version = 2
+
+[[plugin]]
+id = "front"
+version = 1
+
+[[plugin]]
+id = "people"
+version = 1
+
+[[plugin]]
+id = "offerings"
+version = 1
+
+[[plugin]]
+id = "posts"
+version = 1

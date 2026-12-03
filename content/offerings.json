@@ -1,0 +1,42 @@
+{
+  "collections": {
+    "offerings": [
+      {
+        "id": "cut",
+        "values": {
+          "title": "A cut",
+          "slug": "cut",
+          "band": "The list",
+          "position": "01",
+          "note": "What you have, taken care of.",
+          "price": "Twenty-eight pounds",
+          "status": "published"
+        }
+      },
+      {
+        "id": "fringe",
+        "values": {
+          "title": "A fringe",
+          "slug": "fringe",
+          "band": "The list",
+          "position": "02",
+          "note": "Cut into the length you already have.",
+          "price": "Thirty-four pounds",
+          "status": "published"
+        }
+      },
+      {
+        "id": "rest",
+        "values": {
+          "title": "Start again",
+          "slug": "rest",
+          "band": "The list",
+          "position": "03",
+          "note": "Shorter. We talk about it before the scissors come out.",
+          "price": "Forty-two pounds",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

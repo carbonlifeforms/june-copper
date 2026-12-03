@@ -1,0 +1,32 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $people := .Site.Plugins.people.people }}
+{{ $offers := .Site.Plugins.offerings.offerings }}
+{{ $posts := .Site.Plugins.posts.posts }}
+<section class="chairs">
+  <header>
+    <h1>{{ $home.name }}</h1>
+    <p>{{ $home.line }}</p>
+  </header>
+  <ol class="cutters">
+    {{ range $people }}
+    <li>
+      <a href="{{ .url }}">
+        {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+        <span>{{ .title }}</span>
+        <em>{{ .role }}</em>
+      </a>
+    </li>
+    {{ end }}
+  </ol>
+  <div class="split">
+    <ol class="list">
+      {{ range $offers }}
+      <li><a href="{{ .url }}">{{ .title }}</a><span>{{ .price }}</span></li>
+      {{ end }}
+    </ol>
+    <div>
+      {{ with $home.hero }}<img class="room" src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+      {{ range $posts }}<p><a href="{{ .url }}">{{ .title }}.</a> {{ .summary }}</p>{{ end }}
+    </div>
+  </div>
+</section>
