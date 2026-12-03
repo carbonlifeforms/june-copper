@@ -3,6 +3,7 @@
 {{ $offers := .Site.Plugins.offerings.offerings }}
 {{ $posts := .Site.Plugins.posts.posts }}
 <section class="chairs">
+  {{ with $home.hero }}<img class="banner" src="{{ .url }}" alt="{{ .alt }}">{{ end }}
   <header>
     <h1>{{ $home.name }}</h1>
     <p>{{ $home.line }}</p>
@@ -25,7 +26,6 @@
       {{ end }}
     </ol>
     <div>
-      {{ with $home.hero }}<img class="room" src="{{ .url }}" alt="{{ .alt }}">{{ end }}
       {{ range $posts }}<p><a href="{{ .url }}">{{ .title }}.</a> {{ .summary }}</p>{{ end }}
     </div>
   </div>
